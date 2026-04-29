@@ -1,0 +1,222 @@
+[
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "clean",
+    "ate_rmse": 1.6687600419299093,
+    "rpe_rmse": 0.04139730429407052,
+    "tracking_rate": 0.6818799239337137,
+    "per_frame_ms": 48.73660380007585,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2511
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "blur_mild",
+    "ate_rmse": 1.9192517363930863,
+    "rpe_rmse": 0.04278492204277407,
+    "tracking_rate": 0.6639500135832654,
+    "per_frame_ms": 38.22990010316964,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2445
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "blur_medium",
+    "ate_rmse": 0.7250490458889008,
+    "rpe_rmse": 0.04558815011953411,
+    "tracking_rate": 0.20863895680521596,
+    "per_frame_ms": 19.51922345977319,
+    "failure_mode": "feature_starvation",
+    "traj_rows": 769
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "blur_severe",
+    "ate_rmse": null,
+    "rpe_rmse": null,
+    "tracking_rate": 0.0008149959250203749,
+    "per_frame_ms": 14.716870431211058,
+    "failure_mode": "complete_failure",
+    "traj_rows": 4
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "dark_mild",
+    "ate_rmse": 1.7139468282373076,
+    "rpe_rmse": 0.04144402755326922,
+    "tracking_rate": 0.6840532464004346,
+    "per_frame_ms": 46.598611351978775,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2519
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "dark_medium",
+    "ate_rmse": 1.808315742567433,
+    "rpe_rmse": 0.042057656831441324,
+    "tracking_rate": 0.691388209725618,
+    "per_frame_ms": 45.2900698235474,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2546
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "dark_severe",
+    "ate_rmse": 1.7685442331062176,
+    "rpe_rmse": 0.041141522879447424,
+    "tracking_rate": 0.6911165444172779,
+    "per_frame_ms": 44.03402991815471,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2545
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "noise_mild",
+    "ate_rmse": 2.63811786278164,
+    "rpe_rmse": 0.04116124286147457,
+    "tracking_rate": 0.6943765281173594,
+    "per_frame_ms": 56.37268525371728,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2557
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "noise_medium",
+    "ate_rmse": 1.8765384093390478,
+    "rpe_rmse": 0.04073059798644864,
+    "tracking_rate": 0.7185547405596305,
+    "per_frame_ms": 57.57712650920696,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2646
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "ORB",
+    "degradation": "noise_severe",
+    "ate_rmse": 2.3378967498818417,
+    "rpe_rmse": 0.043225225006123795,
+    "tracking_rate": 0.6943765281173594,
+    "per_frame_ms": 65.36342422966074,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2557
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "clean",
+    "ate_rmse": 0.6333989279281711,
+    "rpe_rmse": 0.05085410489618658,
+    "tracking_rate": 0.5275740287965227,
+    "per_frame_ms": 101.03983732748783,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1943
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "blur_mild",
+    "ate_rmse": 0.7813227929906339,
+    "rpe_rmse": 0.05566766978226352,
+    "tracking_rate": 0.4745992936701983,
+    "per_frame_ms": 83.4596097501706,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1748
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "blur_medium",
+    "ate_rmse": 1.3192626135052925,
+    "rpe_rmse": 0.06400981312523182,
+    "tracking_rate": 0.41917957076881285,
+    "per_frame_ms": 105.09340896482121,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1544
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "blur_severe",
+    "ate_rmse": 0.04858603921619126,
+    "rpe_rmse": 0.040534941133145895,
+    "tracking_rate": 0.038576473784297745,
+    "per_frame_ms": 85.72616323318772,
+    "failure_mode": "feature_starvation",
+    "traj_rows": 143
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "dark_mild",
+    "ate_rmse": 0.41571192281528335,
+    "rpe_rmse": 0.052209282713729065,
+    "tracking_rate": 0.5180657430046183,
+    "per_frame_ms": 114.14199895926107,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1908
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "dark_medium",
+    "ate_rmse": 1.3838987100882014,
+    "rpe_rmse": 0.05362842623895422,
+    "tracking_rate": 0.5118174409127955,
+    "per_frame_ms": 111.24548913343389,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1885
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "dark_severe",
+    "ate_rmse": 1.3937543098815965,
+    "rpe_rmse": 0.05716003232780107,
+    "tracking_rate": 0.49551752241238795,
+    "per_frame_ms": 99.80188997331875,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1825
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "noise_mild",
+    "ate_rmse": 0.9431714163944981,
+    "rpe_rmse": 0.049643434548280956,
+    "tracking_rate": 0.556642216788916,
+    "per_frame_ms": 125.47390846892714,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 2050
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "noise_medium",
+    "ate_rmse": 0.9984433851389788,
+    "rpe_rmse": 0.05351863016783316,
+    "tracking_rate": 0.5091007878293942,
+    "per_frame_ms": 125.53055483254967,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1875
+  },
+  {
+    "seq": "MH_01_easy",
+    "detector": "SIFT",
+    "degradation": "noise_severe",
+    "ate_rmse": 3.7045861841464345,
+    "rpe_rmse": 0.13868231807769868,
+    "tracking_rate": 0.34121162727519694,
+    "per_frame_ms": 135.31410046597657,
+    "failure_mode": "tracking_loss",
+    "traj_rows": 1257
+  }
+]
